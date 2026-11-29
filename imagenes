@@ -1,1 +1,9 @@
+<header>
 
+<img
+    src="imagenes/foto-estefania.jpg"
+    alt="Fotografía profesional"
+    class="profile-photo"
+>
+
+<h1>Estefania Chaverra Pérez</h1>
