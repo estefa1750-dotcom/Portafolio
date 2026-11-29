@@ -1,18 +1,23 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Portafolio profesional de Estefania Chaverra Pérez">
+    <meta name="description" content="Portafolio profesional de Estefania Chaverra Pérez, Administradora Tecnológica y Analista de Talento Humano.">
 
     <title>Estefania Chaverra Pérez | Portafolio Profesional</title>
 
     <!-- Biblioteca para generar PDF -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 
+    <!-- Iconos de redes sociales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
     <style>
+
         * {
             margin: 0;
             padding: 0;
@@ -21,33 +26,44 @@
         }
 
         body {
-            background: #FFD8A8;
-            color: #263445;
-            line-height: 1.6;
+            background: #eef1f5;
+            color: #344054;
+            line-height: 1.7;
         }
 
+        /* ENCABEZADO */
+
         header {
-            background: linear-gradient(135deg, #A84300, #E87924);
+            background: linear-gradient(135deg, #142b45, #254c70);
             color: white;
             padding: 65px 20px;
             text-align: center;
         }
 
         header h1 {
-            font-size: 42px;
+            font-size: 40px;
             margin-bottom: 10px;
         }
 
         header h2 {
             font-size: 21px;
             font-weight: 400;
-            color: #FFE2A8;
+            color: #e5bd75;
         }
 
         header p {
-            margin-top: 15px;
-            color: #ffffff;
+            margin-top: 12px;
+            color: #e5eaf0;
         }
+
+        .header-line {
+            width: 75px;
+            height: 3px;
+            background: #e5bd75;
+            margin: 20px auto;
+        }
+
+        /* MENU */
 
         nav {
             background: white;
@@ -60,36 +76,47 @@
         }
 
         nav a {
-            color: #A84300;
+            color: #254c70;
             text-decoration: none;
-            margin: 0 15px;
+            margin: 0 12px;
             font-weight: 600;
+            font-size: 14px;
         }
 
         nav a:hover {
-            color: #E87924;
+            color: #bd9146;
         }
 
+        /* CONTENEDOR */
+
         .container {
-            max-width: 1000px;
+            max-width: 1050px;
             margin: 35px auto;
             padding: 0 20px;
         }
 
         section {
             background: white;
-            padding: 30px;
+            padding: 32px;
             margin-bottom: 25px;
             border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
 
         section h2 {
-            color: #A84300;
-            margin-bottom: 18px;
-            border-bottom: 2px solid #D4AD68;
+            color: #254c70;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #d6b36b;
             padding-bottom: 10px;
+            font-size: 23px;
         }
+
+        section h3 {
+            color: #254c70;
+            margin-bottom: 8px;
+        }
+
+        /* PERFIL */
 
         .profile {
             text-align: justify;
@@ -99,36 +126,131 @@
             margin-bottom: 15px;
         }
 
-        .experience {
-            border-left: 4px solid #D4AD68;
-            padding-left: 20px;
+        .highlight {
+            color: #254c70;
+            font-weight: bold;
         }
 
-        .experience h3 {
-            color: #A84300;
+        /* INFORMACION PROFESIONAL */
+
+        .experience {
+            border-left: 4px solid #d6b36b;
+            padding-left: 20px;
         }
 
         .experience p {
             margin-top: 8px;
         }
 
+        /* FORMACION Y CURSOS */
+
+        .course {
+            background: #f4f6f9;
+            padding: 18px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #254c70;
+        }
+
+        .course h3 {
+            margin-bottom: 5px;
+        }
+
+        .course p {
+            color: #596579;
+        }
+
+        /* HABILIDADES */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
         .tag {
             display: inline-block;
-            background: #FFE8D0;
-            color: #A84300;
-            padding: 8px 15px;
+            background: #e9eff6;
+            color: #254c70;
+            padding: 9px 16px;
             border-radius: 20px;
-            margin: 5px;
             font-size: 14px;
+            font-weight: 500;
         }
+
+        /* PROYECTOS */
+
+        .project {
+            background: #f7f8fa;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-left: 4px solid #d6b36b;
+        }
+
+        .project-label {
+            display: inline-block;
+            background: #254c70;
+            color: white;
+            padding: 4px 13px;
+            border-radius: 15px;
+            font-size: 12px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .project p {
+            text-align: justify;
+        }
+
+        /* REDES SOCIALES */
+
+        .social-container {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            margin-top: 22px;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            padding: 13px 23px;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .facebook {
+            background: #1877F2;
+        }
+
+        .instagram {
+            background: #C13584;
+        }
+
+        .social-btn:hover {
+            transform: translateY(-3px);
+            opacity: 0.88;
+        }
+
+        /* CONTACTO */
 
         .contact {
             text-align: center;
         }
 
-        .contact a {
+        .contact p {
+            margin-bottom: 8px;
+        }
+
+        .contact a.email-btn {
             display: inline-block;
-            background: #E87924;
+            background: #254c70;
             color: white;
             padding: 12px 25px;
             margin-top: 15px;
@@ -136,22 +258,23 @@
             border-radius: 7px;
         }
 
-        .contact a:hover {
-            background: #A84300;
+        .contact a.email-btn:hover {
+            background: #bd9146;
         }
 
-        /* BOTON DE DESCARGA PDF */
+        /* DESCARGA PDF */
+
         .download-container {
             text-align: center;
             padding: 25px 15px 40px;
         }
 
         .download-btn {
-            background: #A84300;
+            background: #254c70;
             color: white;
-            border: 2px solid #D4AD68;
-            padding: 15px 30px;
-            font-size: 17px;
+            border: 2px solid #d6b36b;
+            padding: 16px 30px;
+            font-size: 16px;
             font-weight: bold;
             border-radius: 10px;
             cursor: pointer;
@@ -159,104 +282,181 @@
         }
 
         .download-btn:hover {
-            background: #E87924;
+            background: #bd9146;
             transform: translateY(-3px);
         }
 
+        /* PIE DE PAGINA */
+
         footer {
-            background: #A84300;
+            background: #142b45;
             color: white;
             text-align: center;
-            padding: 22px;
-            margin-top: 40px;
+            padding: 25px;
         }
 
-        @media (max-width: 600px) {
+        footer p {
+            margin: 5px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 700px) {
+
             header h1 {
-                font-size: 30px;
+                font-size: 29px;
+            }
+
+            nav {
+                position: static;
             }
 
             nav a {
                 display: inline-block;
-                margin: 5px;
-                font-size: 14px;
+                margin: 6px;
             }
 
             section {
                 padding: 22px;
             }
+
+            .social-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .social-btn {
+                width: 220px;
+                justify-content: center;
+            }
         }
 
-        /* ESTILOS PARA IMPRESION PDF */
+        /* CONFIGURACION PDF */
+
         @media print {
+
             body {
                 background: white;
             }
 
-            nav, .download-container {
+            nav,
+            .download-container {
                 display: none !important;
             }
 
-            .container {
-                margin: 15px auto;
-            }
-
-            section {
-                box-shadow: none;
-                border: 1px solid #eeeeee;
+            section,
+            .project,
+            .course {
                 break-inside: avoid;
             }
 
-            header, footer {
+            header,
+            footer,
+            .project-label,
+            .tag,
+            .social-btn {
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
             }
         }
+
     </style>
+
 </head>
 
 <body>
 
     <!-- CONTENIDO DEL PORTAFOLIO -->
+
     <div id="portafolio">
 
+        <!-- ENCABEZADO -->
+
         <header>
+
             <h1>Estefania Chaverra Pérez</h1>
+
+            <div class="header-line"></div>
+
             <h2>Administración Tecnológica</h2>
-            <p>Estudiante de octavo semestre | ITM - Medellín</p>
+
+            <p>Analista de Talento Humano | Estudiante de octavo semestre - ITM</p>
+
+            <p>Medellín, Colombia</p>
+
         </header>
+
+        <!-- MENU DE NAVEGACION -->
+
+        <nav>
+
+            <a href="#perfil">Perfil</a>
+
+            <a href="#formacion">Formación</a>
+
+            <a href="#experiencia">Experiencia</a>
+
+            <a href="#habilidades">Habilidades</a>
+
+            <a href="#cursos">Cursos</a>
+
+            <a href="#proyectos">Proyectos</a>
+
+            <a href="#contacto">Contacto</a>
+
+        </nav>
 
         <main class="container">
 
             <!-- PERFIL PROFESIONAL -->
+
             <section id="perfil" class="profile">
+
                 <h2>Perfil Profesional</h2>
 
                 <p>
-                    Estudiante de octavo semestre de Administración
-                    Tecnológica en la Institución Universitaria ITM.
-                    Cuento con experiencia laboral en el área de Talento
-                    Humano como Analista de Talento Humano en Grupo Éxito.
+                    <span class="highlight">
+                        Analista de Talento Humano con 4 años de experiencia
+                    </span>
+                    en búsqueda y manejo de personal, en empresas de
+                    servicios temporales en Medellín. Cuento con buen
+                    manejo de Excel, gestión de fuentes de reclutamiento,
+                    seguimiento de novedades y reducción de errores
+                    en procesos.
                 </p>
 
                 <p>
-                    Es un ciudadano global que cuenta con formación
-                    integral, con cualidades éticas y de autonomía para
-                    su desarrollo profesional, con capacidad para
-                    planear, organizar, dirigir, controlar y evaluar los
-                    procesos de gestión del conocimiento, tecnología e
-                    innovación, alineándolos con la estrategia para el
-                    logro de los objetivos de las organizaciones en las
-                    que interviene, lo cual le permite tomar decisiones
-                    en contextos complejos, dinámicos e inciertos.
+                    Busco aportar eficiencia, trabajo en equipo y
+                    resolución de problemas, contribuyendo al
+                    cumplimiento de los objetivos organizacionales
+                    y al fortalecimiento de los procesos de gestión
+                    humana.
                 </p>
+
+                <p>
+                    Soy una profesional en formación y ciudadana global
+                    que cuenta con formación integral, cualidades éticas
+                    y autonomía para su desarrollo profesional, con
+                    capacidad para planear, organizar, dirigir,
+                    controlar y evaluar los procesos de gestión del
+                    conocimiento, tecnología e innovación,
+                    alineándolos con la estrategia para el logro de
+                    los objetivos de las organizaciones en las que
+                    interviene. Esto me permite desarrollar habilidades
+                    para tomar decisiones en contextos complejos,
+                    dinámicos e inciertos.
+                </p>
+
             </section>
 
             <!-- FORMACION ACADEMICA -->
+
             <section id="formacion">
+
                 <h2>Formación Académica</h2>
 
                 <div class="experience">
+
                     <h3>Administración Tecnológica</h3>
 
                     <p>
@@ -276,14 +476,19 @@
                         <strong>Ubicación:</strong>
                         Medellín, Colombia
                     </p>
+
                 </div>
+
             </section>
 
             <!-- EXPERIENCIA LABORAL -->
+
             <section id="experiencia">
+
                 <h2>Experiencia Laboral</h2>
 
                 <div class="experience">
+
                     <h3>Analista de Talento Humano</h3>
 
                     <p>
@@ -291,66 +496,268 @@
                     </p>
 
                     <p>
-                        Experiencia en el área de Talento Humano.
-                        Participación en procesos relacionados con la
-                        gestión del talento humano y el funcionamiento
-                        organizacional.
+                        <strong>Experiencia:</strong> 4 años en procesos
+                        de Talento Humano.
                     </p>
+
+                    <p>
+                        Experiencia en búsqueda y manejo de personal,
+                        gestión de fuentes de reclutamiento,
+                        seguimiento de novedades, manejo de Excel
+                        y apoyo a procesos administrativos de
+                        gestión humana.
+                    </p>
+
                 </div>
+
             </section>
 
-            <!-- AREAS DE INTERES -->
-            <section>
-                <h2>Áreas de Interés Profesional</h2>
+            <!-- HABILIDADES -->
 
-                <span class="tag">Gestión Administrativa</span>
-                <span class="tag">Talento Humano</span>
-                <span class="tag">Administración Tecnológica</span>
-                <span class="tag">Gestión Organizacional</span>
-                <span class="tag">Desarrollo Empresarial</span>
-                <span class="tag">Gestión del Conocimiento</span>
-                <span class="tag">Tecnología e Innovación</span>
+            <section id="habilidades">
+
+                <h2>Habilidades y Competencias</h2>
+
+                <div class="skills">
+
+                    <span class="tag">Excel</span>
+
+                    <span class="tag">Reclutamiento y selección</span>
+
+                    <span class="tag">Búsqueda de personal</span>
+
+                    <span class="tag">Gestión de Talento Humano</span>
+
+                    <span class="tag">Seguimiento de novedades</span>
+
+                    <span class="tag">Gestión administrativa</span>
+
+                    <span class="tag">Trabajo en equipo</span>
+
+                    <span class="tag">Resolución de problemas</span>
+
+                    <span class="tag">Reducción de errores</span>
+
+                    <span class="tag">Gestión organizacional</span>
+
+                    <span class="tag">Tecnología e innovación</span>
+
+                </div>
+
             </section>
 
-            <!-- CONTACTO -->
+            <!-- CURSOS Y CERTIFICACIONES -->
+
+            <section id="cursos">
+
+                <h2>Cursos y Formación Complementaria</h2>
+
+                <div class="course">
+
+                    <h3>Seguridad y Salud en el Trabajo</h3>
+
+                    <p>
+                        <strong>Institución:</strong> ITM
+                    </p>
+
+                    <p>
+                        <strong>Intensidad:</strong> 120 horas
+                    </p>
+
+                    <p>
+                        <strong>Año:</strong> 2020
+                    </p>
+
+                </div>
+
+                <div class="course">
+
+                    <h3>Excel Avanzado</h3>
+
+                    <p>
+                        <strong>Institución:</strong> Comfama
+                    </p>
+
+                    <p>
+                        <strong>Año:</strong> 2023
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- PROYECTOS -->
+
+            <section id="proyectos">
+
+                <h2>Proyectos y Desarrollo Profesional</h2>
+
+                <!-- PASADO -->
+
+                <div class="project">
+
+                    <span class="project-label">PASADO</span>
+
+                    <h3>Investigación de mercado sobre billeteras digitales</h3>
+
+                    <p>
+                        Estudié la adopción de billeteras digitales
+                        entre universitarios de Medellín mediante
+                        herramientas de análisis estratégico como
+                        PESTEL, análisis competitivo y matrices EFI/EFE,
+                        utilizando fuentes académicas colombianas.
+                    </p>
+
+                </div>
+
+                <!-- PRESENTE -->
+
+                <div class="project">
+
+                    <span class="project-label">PRESENTE</span>
+
+                    <h3>
+                        Investigación sobre resistencia al cambio
+                        tecnológico en la gestión del talento humano
+                    </h3>
+
+                    <p>
+                        Artículo en coautoría sobre los factores
+                        que generan resistencia a las plataformas
+                        digitales de gestión humana en empresas
+                        de servicios de Medellín. El trabajo aborda
+                        los marcos teóricos TAM, UTAUT2 y la
+                        Teoría de Resistencia a la Innovación.
+                    </p>
+
+                </div>
+
+                <!-- FUTURO -->
+
+                <div class="project">
+
+                    <span class="project-label">FUTURO</span>
+
+                    <h3>
+                        Desarrollo y crecimiento profesional
+                    </h3>
+
+                    <p>
+                        Culminar la formación profesional en
+                        Administración Tecnológica y desarrollar
+                        un proyecto de grado enfocado en la
+                        gestión del talento humano, integrando
+                        conocimientos administrativos,
+                        tecnológicos y organizacionales.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- CONTACTO Y REDES SOCIALES -->
+
             <section id="contacto" class="contact">
-                <h2>Contacto</h2>
 
-                <p>¿Deseas conocer más sobre mi perfil profesional?</p>
+                <h2>Contacto y Redes Sociales</h2>
+
+                <p>
+                    Estoy abierta a nuevas oportunidades
+                    profesionales y espacios de crecimiento.
+                </p>
 
                 <p>
                     <strong>Correo electrónico:</strong>
                     estefa1750@gmail.com
                 </p>
 
-                <a href="mailto:estefa1750@gmail.com">
+                <a class="email-btn" href="mailto:estefa1750@gmail.com">
+
+                    <i class="fas fa-envelope"></i>
                     Enviar un correo
+
                 </a>
+
+                <div class="social-container">
+
+                    <!-- FACEBOOK -->
+
+                    <a
+                        class="social-btn facebook"
+                        href="https://www.facebook.com/estefania.chaverraperez/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <i class="fab fa-facebook-f"></i>
+
+                        Facebook
+
+                    </a>
+
+                    <!-- INSTAGRAM -->
+
+                    <a
+                        class="social-btn instagram"
+                        href="https://www.instagram.com/estefa1520/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <i class="fab fa-instagram"></i>
+
+                        Instagram
+
+                    </a>
+
+                </div>
+
             </section>
 
         </main>
 
+        <!-- PIE DE PAGINA -->
+
         <footer>
-            <p>© 2026 Estefania Chaverra Pérez | Portafolio Profesional</p>
-            <p>Administración Tecnológica - ITM</p>
+
+            <p>
+                © 2026 Estefania Chaverra Pérez
+            </p>
+
+            <p>
+                Administración Tecnológica - ITM
+            </p>
+
+            <p>
+                Portafolio Profesional
+            </p>
+
         </footer>
 
     </div>
 
-    <!-- BOTON DESCARGAR PDF -->
+    <!-- BOTON DE DESCARGA PDF -->
+
     <div class="download-container">
+
         <button class="download-btn" onclick="descargarPDF()">
-            📄 Descargar portafolio en PDF
+
+            <i class="fas fa-file-pdf"></i>
+
+            Descargar portafolio en PDF
+
         </button>
+
     </div>
 
-    <!-- FUNCION PARA GENERAR EL PDF -->
+    <!-- FUNCION PARA GENERAR PDF -->
+
     <script>
+
         function descargarPDF() {
 
             const elemento = document.getElementById('portafolio');
 
             const opciones = {
+
                 margin: 10,
 
                 filename: 'Portafolio_Estefania_Chaverra_Perez.pdf',
@@ -375,14 +782,18 @@
                 pagebreak: {
                     mode: ['css', 'legacy']
                 }
+
             };
 
             html2pdf()
                 .set(opciones)
                 .from(elemento)
                 .save();
+
         }
+
     </script>
 
 </body>
+
 </html>
