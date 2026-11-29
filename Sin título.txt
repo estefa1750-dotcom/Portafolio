@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -362,6 +361,17 @@
 
     </style>
 
+    profile-photo {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #d6b36b;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    margin: 0 auto 20px;
+    display: block;
+}
+
 </head>
 
 <body>
@@ -374,7 +384,15 @@
 
         <header>
 
-            <h1>Estefania Chaverra Pérez</h1>
+           <header>
+
+<img
+    src="imagenes/foto-estefania.jpg"
+    alt="Fotografía profesional"
+    class="profile-photo"
+>
+
+<h1>Estefania Chaverra Pérez</h1
 
             <div class="header-line"></div>
 
